@@ -42,13 +42,14 @@ const yaz=()=>bilgi.replaceChildren(...BILGI[set%BILGI.length].map(t=>Object.ass
 yaz();
 const boya=()=>{
   ciz();
-  const u=ara(1,20,f),dar=innerWidth<=760,v=ara(70,84,f);
+  const u=ara(1,20,f),dar=innerWidth<=760,v=ara(48,57,f);
   cof.style.transform=`translateX(${-u*112}vw)`;kit.style.transform=`translateX(${u*112}vw)`;
   soz.style.opacity=ara(34,44,f)*(1-ara(KITAP+1,55,f));
   cek.style.setProperty('--golge',1-ara(KITAP,51,f)+ara(56,61,f));
+  cek.style.setProperty('--am',(f>47&&f<60?88+12*ara(56,60,f):100)+'%');cek.style.setProperty('--gy',f>53?'15%':'26%');cek.style.setProperty('--ga',f>53?'-1.5%':'2%');
   cek.style.transform=`translate(-50%,-50%) scale(${dar?1-.2*v:1})`;
   const s=f>=(dar?79:SICRA+3);if(s!==sacildi){sacildi=s;bilgi.classList.toggle('sac',s)}
-  const dur=f<1||f>=SON;ipucu.style.opacity=dur?1:0;ipucu.classList.toggle('son',f>=SON);dokunIsaret.style.top=f>=SON?'80%':'52%';dokunIsaret.classList.toggle('var',dur);ipucu.textContent=f>=SON?'Dokun, süt yeni bilgi saçsın':'Dokun, çekirdek açılsın';
+  const dur=f<1||f>=SON;ipucu.style.opacity=dur?1:0;ipucu.classList.toggle('son',f>=SON);dokunIsaret.style.top=f>=SON?'83%':'52%';dokunIsaret.classList.toggle('var',dur);ipucu.textContent=f>=SON?'Dokun, süt yeni bilgi saçsın':'Dokun, çekirdek açılsın';
 };
 const adim=z=>{
   const dt=Math.min(50,z-once);once=z;
